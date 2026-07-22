@@ -1,0 +1,16 @@
+[Script Info]
+Title: TEMPLATE - Replace with video title
+ScriptType: v4.00+
+PlayResX: 1440
+PlayResY: 2560
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Helvetica,44,&H00FFFFFF,&H000000FF,&H00000000,&H40000000,0,1,0,0,100,100,0,0,1,1.5,2,2,40,40,70,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.20,Default,,0,0,0,,{\fad(80,80)}First word here
+Dialogue: 0,0:00:03.20,0:00:06.60,Default,,0,0,0,,{\fad(80,80)}second word
+Dialogue: 0,0:00:06.60,0:00:10.60,Default,,0,0,0,,{\fad(80,80)}third word
